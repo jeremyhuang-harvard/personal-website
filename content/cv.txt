@@ -1,0 +1,72 @@
+# ============================================================
+#  CV PAGE CONTENT — edit this file, save, refresh (Cmd+Shift+R).
+#  This is the SHORT web CV. Everything else lives in the PDF.
+#
+#  HOW IT WORKS
+#  • Set the full-CV PDF link below with  pdf:  and the button
+#    text with  pdf-label:
+#  • Start a section with two hashes:        ## Education
+#  • Start an entry with an equals sign:      = Harvard University
+#       under it, add a date:                 when: 2025 – 2030
+#       every other line becomes a detail line
+#  • Make a link anywhere with:  [the words](https://the-url)
+#  • Lines starting with "# " are notes and are ignored.
+#  • Reorder / add / remove freely — the page rebuilds from this.
+# ============================================================
+
+pdf: https://drive.google.com/file/d/1WMNIg0NhyXGScZu7e_W7B2RFrtyTrFSq/view?usp=drive_link
+pdf-label: Read the full CV (PDF)
+
+## Education
+
+= Harvard University
+when: 2025 – 2030
+Ph.D. in Economics (expected 2030) 
+Advised by Andrei Shleifer
+
+= University of Chicago
+when: 2019 – 2023
+M.A. in Social Sciences (Economics) 
+B.A. in Economics with Honors
+B.A. in Psychology.
+Summa cum laude · Phi Beta Kappa
+
+## Work Experience
+
+= Walmart — Economist & Data Scientist
+when: 2023 – 2025
+Ran nation-wide field experiments on fulfillment, fee optimization, and sponsored search.
+
+= University of Chicago — Research Assistant  
+when: 2020 – 2023
+Alex Imas, John A. List, and Abigail Sussman
+
+= Behavioralize — Analyst
+when: 2021
+Studied consumer behavior in food and grocery; estimated demand with discrete-choice models.
+
+## Awards + Honors
+
+= [Graduation Speaker](https://www.youtube.com/watch?v=GPeO1BEnuig&t=336s)
+when: 2023
+The College at the University of Chicago
+
+= David S. Hu Award 
+when: 2023
+Department of Economics, University of Chicago.
+
+= Mary Jean Mulvaney Prize
+when: 2023
+Department of Athletics, University of Chicago.
+
+= Harper Award
+when: 2022
+Department of Social Sciences, University of Chicago
+
+= Gary Becker Scholar
+when: 2022
+Top 5% GPA 
+
+= Robert Maynard Hutchins Scholar
+when: 2021
+Top 10% GPA

@@ -1,0 +1,68 @@
+# ============================================================
+#  ABOUT PAGE CONTENT
+#  Edit this file to update the About page, save it, then
+#  refresh the site (Cmd+Shift+R). No code required.
+#
+#  HOW IT WORKS
+#  • Separate each life stage with a line of three dashes:  ---
+#  • Each stage can set these fields (one per line):
+#       year:   the year or label (shown in green)
+#       title:  the stage name
+#       image:  path to the graphic (from the site folder)
+#       alt:    short description of the image (accessibility)
+#  • After the fields, write the story as normal paragraphs.
+#    Leave a blank line between paragraphs. Write as much as
+#    you want — the layout adjusts.
+#  • To add a link, write it like this:  [the words](https://the-url)
+#    e.g.  the [graduation speaker](https://youtu.be/...) for 2023
+#  • Add a new stage by copying a whole block between two ---
+#    lines and editing it. Order = top-to-bottom = chronological.
+#  • Graphics auto-alternate left / right. To force a side, add
+#       side:  left      (or  side: right )
+#  • The LAST block uses  style: closing  -> its image shows
+#    centered below the final section as the closing photo.
+#  • Lines starting with "# " are notes and are ignored.
+# ============================================================
+
+headline: An (Unserious) Bio About Me
+
+---
+year: 2000
+title: New Jersey
+image: images/transparent_backgrounds_png/nj.png
+alt: New Jersey
+
+I was born and raised (by my very fun and loving family) in the garden state. Inspired by Lightning McQueen of Pixar's Cars, I was the fastest kid in my kindergarten class.
+
+---
+year: 2019
+title: University of Chicago
+image: images/transparent_backgrounds_png/UChicago_transparent.png
+alt: University of Chicago
+
+I attended the University of Chicago, where I studied Economics and Psychology. I was mentored by several geniuses, including Alex Imas and John List. The speed from my kindergarten age was quite useful in college -- I was a Long Jumper for the UChicago Maroons. My lovely classmates selected me as the [graduation speaker](https://www.youtube.com/watch?v=GPeO1BEnuig&t=336s) for 2023.
+
+---
+year: 2023
+title: Walmart
+image: images/transparent_backgrounds_png/Walmart_transparent.png
+alt: Walmart
+
+Following graduation, I worked as an economist at Walmart for two years. We ran nation-wide experiments to study consumer behavior, labor, and pricing. I purchased a racing simulator using my employee discount. 
+
+---
+year: 2025
+title: Harvard
+image: images/transparent_backgrounds_png/Harvard_transparent.png
+alt: Harvard
+
+I am currently doing my PhD in Economics at Harvard, where I am advised by Andrei Shleifer. We study the role of cognition in economic behavior and how this intersects with artificial intelligence. 
+
+---
+year: Today
+title: Family
+image: images/barrel.jpeg
+alt: With my grandparents at Wilson Creek
+style: closing
+
+This is a cool picture of Grandpa, Grandma, and me standing in a barrel. Hug your grandparents!

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Jeremy Huang</title>
+  <meta name="description" content="Curriculum vitae for Jeremy Huang — economist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topnav">
+    <div class="topnav__inner">
+      <a class="topnav__name" href="index.html">Jeremy Huang</a>
+      <nav class="topnav__links" aria-label="Sections">
+        <a href="about.html">About</a>
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="videos.html">Media</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1 class="cv-header">
+      <img class="cv-vita" src="images/transparent_backgrounds_png/Vita_transparent.png" alt="Curriculum Vitae" />
+    </h1>
+
+    <!-- The CV content is built from content/cv.txt by cv.js.
+         To change the page, edit that text file — not this one. -->
+    <div class="cv" id="cv"></div>
+  </main>
+
+  <script src="cv.js"></script>
+</body>
+</html>
