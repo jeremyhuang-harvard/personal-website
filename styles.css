@@ -385,27 +385,57 @@ img.doodle {
 
 /* Videos & Media — VHS stood on end (90°) & bigger; pencil flipped 180°
    overlapping it; whole cluster centered */
-.d-vhs    { left: 54.5%; bottom: -325px; width: clamp(460px, 58vw, 780px);
+.d-vhs    { left: 54.5%; bottom: -360px; width: clamp(460px, 58vw, 780px);
             transform: translateX(-50%) rotate(90deg); z-index: 1; }
 /* pencil: transparent PNG, opaque inside its own outline. Lowered below the
    label and nudged left; sits above the VHS via z-index. */
-.d-pencil { left: 50%; bottom: -215px;  width: clamp(440px, 56vw, 760px);
+.d-pencil { left: 50%; bottom: -250px;  width: clamp(440px, 56vw, 760px);
             transform: translateX(-64%) rotate(150deg); z-index: 2; }
-.obj--media .obj__label { left: 50%; bottom: 205px; transform: translateX(-50%); }
+/* level with About/CV (top:470), but never ride up into the name on tall screens */
+.obj--media .obj__label { left: 50%; top: max(470px, calc(50% + 58px)); transform: translateX(-50%); }
 
 /* mobile: drop the crop trick, stack the objects in a calm column */
-@media (max-width: 46rem) {
-  .stage { overflow: visible; min-height: auto; padding: 3rem 1.5rem 4rem; }
-  .stage__name { position: static; margin-bottom: 2.5rem;
-                 font-size: clamp(2.2rem, 1rem + 7vw, 3.4rem); }
-  .obj { position: static !important; inset: auto !important; width: auto !important; margin: 0 auto 2.5rem;
-         display: flex; flex-direction: column; align-items: center;
-         transform: none !important; pointer-events: auto !important; }
-  .obj img { width: clamp(150px, 55vw, 240px) !important; height: auto !important;
-             position: static !important; transform: none !important; margin: 0 auto !important; }
-  .obj--about .d-spike { margin-top: -1.5rem !important; }
-  .obj__label { position: static !important; transform: none !important; margin-top: 1rem; text-align: center; }
-  .obj__label::after { margin-inline: auto; }
+/* Narrow screens (phones, tablets, squished windows): the wide "stage" with its
+   cropped-edge doodles is a wide-screen composition. Keep it simple here — just
+   the name and the three tape buttons, stacked and centered. */
+@media (max-width: 75rem) {
+  .stage {
+    overflow: visible;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+  }
+  .stage__name {
+    position: static; inset: auto; height: auto; display: block; width: 100%;
+    margin: 0 0 2.75rem;
+    font-size: clamp(1.7rem, 7vw, 3rem); line-height: 1.1; text-align: center;
+  }
+
+  /* hide the doodles; the tape labels are the buttons */
+  .obj img { display: none !important; }
+
+  .obj {
+    position: static !important; inset: auto !important; width: auto !important;
+    margin: 0; display: block;
+    transform: none !important; pointer-events: auto !important;
+  }
+  .obj + .obj { margin-top: 1.4rem; }
+
+  .obj__label {
+    position: static !important;
+    margin: 0 auto;
+    width: min(320px, 82vw);
+    height: clamp(74px, 23vw, 104px);
+    padding: 0 1.4rem;
+    font-size: clamp(1.55rem, 6vw, 2rem);
+  }
+  /* subtle hand-placed tilt so the stacked tape feels casual, not rigid */
+  .obj--about .obj__label { transform: rotate(-1.5deg); }
+  .obj--cv .obj__label    { transform: rotate(1.5deg); }
+  .obj--media .obj__label { transform: rotate(-1deg); }
 }
 
 /* ---------- accessibility floor ---------- */
